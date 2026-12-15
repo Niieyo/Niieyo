@@ -8,7 +8,7 @@ I hold a National Diploma in Information Technology (Software Development) and a
 
 I enjoy building solutions, improving software quality, identifying defects, and automating repetitive processes. I'm continuously expanding my technical knowledge and gaining hands-on experience to grow as a software developer and QA automation engineer.
 
-🚀 About Me
+### 🚀 About Me
 
 🔭 Currently developing my skills in software development, QA automation, and RPA.
 
@@ -30,23 +30,6 @@ I enjoy building solutions, improving software quality, identifying defects, and
 
 ⚡ Fun fact: I enjoy solving problems, finding bugs, and turning repetitive tasks into automated workflows.
 
-🛠️ Technologies & Tools
-
-Programming: Java, C#, JavaScript
-
-Test Automation: Playwright, Selenium WebDriver, Cucumber
-
-API Testing: Postman
-
-RPA: UiPath
-
-Tools: Git, GitHub, Maven, Azure DevOps
-
-Testing: Manual Testing, Functional Testing, Regression Testing, API Testing
-
-🎓 Certifications
-
-ISTQB® Certified Tester Foundation Level (CTFL)
 
 ### 🧪 Software Testing & QA Skills
 
