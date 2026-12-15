@@ -48,16 +48,16 @@ Testing: Manual Testing, Functional Testing, Regression Testing, API Testing
 
 ISTQB® Certified Tester Foundation Level (CTFL)
 
-### Software Testing Skills
+### 🧪 Software Testing & QA Skills
 
-- Functional, regression, integration, and exploratory testing
-- UI and API test automation
-- Test case design and execution
-- Defect reporting and tracking
-- Behaviour-Driven Development (BDD)
-- Page Object Model (POM)
-- Test documentation and requirements traceability
-- Continuous Integration and test reporting
+- **Testing Types:** Functional, Regression, Integration, Exploratory, and End-to-End Testing
+- **Test Automation:** UI Automation, API Testing, and Automated Test Execution
+- **Test Design:** Test Case Design, Test Scenarios, and Test Data Preparation
+- **Defect Management:** Bug Identification, Defect Reporting, Tracking, and Retesting
+- **Testing Methodologies:** Behaviour-Driven Development (BDD) and Agile Testing
+- **Automation Frameworks:** Page Object Model (POM), Selenium WebDriver, Playwright, and Cucumber
+- **Test Documentation:** Test Plans, Test Cases, Requirements Traceability Matrix (RTM), and Test Reports
+- **CI/CD & Version Control:** Azure DevOps Pipelines, Git, GitHub, and Automated Test Reporting
 
 ## 🎓 Education & Certifications
 
